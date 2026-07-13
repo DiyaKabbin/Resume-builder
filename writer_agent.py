@@ -5,22 +5,17 @@ from company_research_agent import retrieve_relevant_research
 import json
 
 load_dotenv()
-genai_client = genai.Client()
-
-
-
 
 _genai_client = None
 
-def get_genai_client():
-    """
-    Lazily create the Gemini client only when it's actually needed.
-    """
-    global _genai_client
 
+def get_genai_client():
+    """Creates the Gemini client only on first actual use, not at import time -
+    decouples importing this file (for pure functions like compute_skill_gaps)
+    from needing a live API key."""
+    global _genai_client
     if _genai_client is None:
         _genai_client = genai.Client()
-
     return _genai_client
 
 
