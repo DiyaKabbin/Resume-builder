@@ -5,7 +5,24 @@ from company_research_agent import retrieve_relevant_research
 import json
 
 load_dotenv()
-client = genai.Client()
+genai_client = genai.Client()
+
+
+
+
+_genai_client = None
+
+def get_genai_client():
+    """
+    Lazily create the Gemini client only when it's actually needed.
+    """
+    global _genai_client
+
+    if _genai_client is None:
+        _genai_client = genai.Client()
+
+    return _genai_client
+
 
 
 import re
@@ -32,7 +49,7 @@ def compute_skill_gaps(jd_analysis: dict, your_skills: list[dict]) -> list[str]:
 def call_writer(system_prompt: str, context: str) -> str:
     """One narrow LLM call, one job. Every section uses this same helper -
     what changes per section is only the prompt and the context fed in."""
-    response = client.models.generate_content(
+    response = get_genai_client().models.generate_content(
         model="gemini-3.1-flash-lite",
         contents=context,
         config=types.GenerateContentConfig(

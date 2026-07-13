@@ -11,7 +11,19 @@ import os
 from pgvector import Vector
 
 load_dotenv()
-genai_client = genai.Client()
+
+_genai_client = None
+
+def get_genai_client():
+    """Creates the Gemini client only on first actual use, not at import time.
+    This decouples importing this file (e.g. for pure functions like chunk_text)
+    from needing a live API key - a real fix for the exact bug where GitHub
+    Actions failed just importing the module for unrelated pure-function tests."""
+    global _genai_client
+    if _genai_client is None:
+        _genai_client = genai.Client()
+    return _genai_client
+
 
 TAVILY_MCP_URL = f"https://mcp.tavily.com/mcp/?tavilyApiKey={os.getenv('TAVILY_API_KEY')}"
 
@@ -68,7 +80,7 @@ def chunk_text(text: str, max_chars: int = 500) -> list[str]:
 
 
 def embed_chunk(text: str) -> list[float]:
-    response = genai_client.models.embed_content(
+    response = get_genai_client().models.embed_content(
         model="gemini-embedding-001",
         contents=text,
         config=types.EmbedContentConfig(output_dimensionality=768)
