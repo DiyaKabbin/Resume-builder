@@ -1,1 +1,8 @@
 .env
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+alembic/versions/__pycache__/
+data/raw_resumes/
+node_modules/
