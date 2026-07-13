@@ -1,0 +1,23 @@
+{
+  "hook": "Electronics & Communication Engineering graduate with hands-on experience in Python automation, AI/ML-driven workflows, and data-centric project delivery. I am eager to apply my background in data extraction, validation, and pattern detection to support the development and integration of production-ready AI services. My technical foundation is aligned with building robust, scalable solutions for generative AI and interactive system workflows.",
+  "adaptability": "As Chess Club Captain, I executed team training and tactical coordination to secure 3rd place in the VTU Rest-of-Bangalore Division. This performance optimized team cohesion and results, successfully qualifying the roster for State Level competition.",
+  "intro": "My background in building maintainable application code aligns well with Yardstick\u2019s focus on integrating AI models into robust, scalable software features. While my current experience does not include Java, Spring Boot, AWS, SQL, or Angular 16, I am a fast learner and am eager to bridge these technical gaps to contribute to your engineering team's deployment and API development goals.",
+  "experience_bullets": [
+    "Delivered 70+ end-to-end data projects, extracting and preprocessing geospatial data to meet Python-based AI model-training requirements against strict SLAs.",
+    "Architected and documented automated extraction workflows using Python, authoring reusable scripts and SOPs that optimized turnaround times and supported team-wide integration.",
+    "Ensured data quality and consistency across high-volume tasks through SQL-driven validation and error tracking, maintaining accuracy standards required for ERP data migration and fallout resolution.",
+    "Developed React JS frontend components with JSON and API-driven features to support internal data tooling, reporting, and Spring Boot service integration."
+  ],
+  "projects": "* **Personal Interview Examiner**: Developed an AI-powered platform utilizing RAG and FastAPI to generate personalized interview questions and skill-gap analysis by processing resumes and job descriptions.\n\n* **MindMode - AI Communication Coach**: Fine-tuned the Mistral-7B model using LoRA and deployed it as a containerized FastAPI service to provide leadership and negotiation coaching.\n\n* **Loan Risk Score Prediction**: Engineered a robust credit-risk pipeline in Python, implementing rigorous feature engineering and leakage-aware validation served through a high-integrity FastAPI REST API.",
+  "core_skills_line": "Python, JavaScript, C++, Machine Learning, Deep Learning, RAG, model fine-tuning, Agentic AI, ML/AI data pipelines, Pandas, NumPy, Matplotlib, Excel, CSV/Data Imports & Exports, C, Git, Google Colab, QGIS, Data Structures & Algorithms, OOP, DBMS, React, Vite, HTML, CSS, Docker, CI/CD, Prometheus, MLflow, Kubernetes",
+  "quick_to_learn_line": "Eager to leverage my foundation to rapidly master Angular 16, AWS, Java, Spring Boot, and SQL at Yardstick.",
+  "skill_gaps": [
+    "angular 16",
+    "aws",
+    "java",
+    "spring boot",
+    "sql"
+  ],
+  "gap": null,
+  "close": "I am eager to contribute to your team\u2019s delivery of bespoke AI solutions, specifically by leveraging my technical skills to support your RAG, fine-tuning, and e-commerce integration projects. I look forward to helping you build the capacity needed to scale these custom AI services and production-ready agents for your enterprise clients."
+}

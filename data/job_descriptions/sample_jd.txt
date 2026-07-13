@@ -1,0 +1,57 @@
+Job Title – Software Engineer Intern
+
+
+
+Roles & Responsibilities:
+
+• Developing applications (coding, programming) in Java / JavaScript / Python etc.
+
+• Improve coding abilities by being introduced to new tools and programming languages!
+
+• Practical experience using computer science knowledge in a professional setting.
+
+• Develop solutions to execute predictions on distributed systems while being exposed to cutting-edge technology at unprecedented scale and speed.
+
+• The ability to create and code appropriate solutions from broadly described challenges.
+
+• Work in a fast-paced workplace to produce high-quality software.
+
+• Collaborating with team members in building POC (Proof of Concept) with latest technology stack and libraries
+
+• Approaching problems and creating solutions
+
+• Proactively learning about new technologies like Spring Boot, React JS, Angular 16, Database concepts etc.
+
+
+
+Integrate AI frameworks into full-stack projects in collaboration with AI experts
+ Develop robust and scalable server-side logic, ensuring high performance and responsiveness
+ Manage full-lifecycle software development, preparing applications for production environments
+ Deploy and manage applications using cloud services like AWS, including EC2, Lambda, and DynamoDB
+ Engage in research to stay abreast of the latest AI techniques and models
+ Write clean, maintainable code for AI applications
+ Participate actively in team meetings and discussions
+ Maintain documentation for research findings and code changes
+
+About Company: At Yardstick, we are at the forefront of artificial intelligence innovation, specializing in AI model integrations, fine-tuning, advanced analytics, image generation, speech AI, and video generation using AI. Our dedicated team works on cutting-edge technology to develop sophisticated frameworks and solutions that redefine user interaction and data processing. We are committed to excellence and pushing the boundaries of what AI can achieve.
+
+
+Skills Required:
+
+• Strong Analytical, communication and presentation skills
+
+• Self-motivated and results-oriented
+
+• Ability to interact with cross-functional teams
+
+• Strong problem-solving abilities
+
+• Knowledge of core computer science concepts such as object-oriented design, algorithm design, data structures, problem-solving, and complexity analysis
+
+
+
+Qualifications :
+
+• Bachelor’s degree in computer science/information technologies Branches.
+
+• Exposure to any programming languages like Java (preferred), C++, Python, JavaScript.

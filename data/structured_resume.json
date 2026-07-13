@@ -1,0 +1,408 @@
+{
+  "narrative": {
+    "hook": [
+      {
+        "content": "Electronics & Communication Engineering graduate with hands-on experience in data analysis, Python automation, and AI/ML-driven workflows. Delivered 70+ data-centric projects involving data extraction, validation, and process automation. Strong interest in analyzing system behavior through structured investigation, root cause analysis, and pattern detection in complex data and interaction systems.",
+        "tags": [
+          "ece",
+          "data-analysis",
+          "ai-ml"
+        ]
+      }
+    ],
+    "adaptability": [
+      {
+        "content": "As Chess Club Captain, I led and trained my team to secure 3rd place in the VTU Rest-of-Bangalore Division, successfully managing team performance, coordination, and morale to qualify for State Level competition.",
+        "tags": [
+          "leadership",
+          "team-coordination",
+          "strategy"
+        ]
+      },
+      {
+        "content": "Serving as Media Club Lead, I directed the club's portfolio by managing article-writing, poetry, and debate initiatives to foster creative expression and engagement.",
+        "tags": [
+          "creative-direction",
+          "management",
+          "mentorship"
+        ]
+      },
+      {
+        "content": "In my role as Cultural Club Lead, I coordinated, trained, and motivated western and classical dance performers to ensure high-quality stage presence and cohesive team execution.",
+        "tags": [
+          "leadership",
+          "coordination",
+          "training"
+        ]
+      },
+      {
+        "content": "Acting as a Public Speaker and Master of Ceremonies, I delivered speeches and hosted various events, honing my ability to engage audiences and communicate effectively in high-pressure environments.",
+        "tags": [
+          "public-speaking",
+          "communication",
+          "engagement"
+        ]
+      }
+    ],
+    "gap": [],
+    "close": []
+  },
+  "experience": [
+    {
+      "company": "Resilience AI",
+      "role": "AI/ML Intern",
+      "date_range": "Aug 2025 - Nov 2025",
+      "raw_bullets": [
+        "Delivered 70+ data projects end-to-end, extracting, preprocessing, and quality-checking geospatial data in QGIS to meet AI model-training requirements on deadline, directly analogous to annotation-project delivery against SLAs.",
+        "Built and documented automated data-extraction workflows in Python, authoring reusable scripts and step-by-step SOPs that cut turnaround time and enabled team-wide reuse.",
+        "Maintained data quality and consistency across high-volume tasks through detail-oriented checks and error tracking, demonstrating strong attention to detail and data accuracy required for ERP data migration and data-fallout resolution.",
+        "Developed React + Vite frontend components with JSON and API-driven features to support data tooling and reporting."
+      ],
+      "tags": [
+        "ai",
+        "ml",
+        "python",
+        "data-engineering",
+        "react",
+        "qgis",
+        "automation"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Pandas",
+      "category": "data",
+      "proficiency": null,
+      "tags": [
+        "data-analysis"
+      ]
+    },
+    {
+      "name": "NumPy",
+      "category": "data",
+      "proficiency": null,
+      "tags": [
+        "data-analysis"
+      ]
+    },
+    {
+      "name": "Matplotlib",
+      "category": "data",
+      "proficiency": null,
+      "tags": [
+        "data-analysis"
+      ]
+    },
+    {
+      "name": "Excel",
+      "category": "data",
+      "proficiency": null,
+      "tags": [
+        "spreadsheet"
+      ]
+    },
+    {
+      "name": "CSV/Data Imports & Exports",
+      "category": "data",
+      "proficiency": null,
+      "tags": [
+        "data-processing"
+      ]
+    },
+    {
+      "name": "ERP workflows",
+      "category": "data",
+      "proficiency": "familiar",
+      "tags": [
+        "enterprise"
+      ]
+    },
+    {
+      "name": "Azure AI Services",
+      "category": "data",
+      "proficiency": "familiar",
+      "tags": [
+        "cloud",
+        "ai"
+      ]
+    },
+    {
+      "name": "Microsoft Foundry",
+      "category": "data",
+      "proficiency": "familiar",
+      "tags": [
+        "cloud"
+      ]
+    },
+    {
+      "name": "Copilot Studio",
+      "category": "data",
+      "proficiency": "familiar",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Python",
+      "category": "backend",
+      "proficiency": null,
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "category": "backend",
+      "proficiency": null,
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "name": "C",
+      "category": "backend",
+      "proficiency": null,
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "name": "C++",
+      "category": "backend",
+      "proficiency": null,
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "name": "Git",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "version-control"
+      ]
+    },
+    {
+      "name": "Google Colab",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "name": "QGIS",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "geospatial"
+      ]
+    },
+    {
+      "name": "Data Structures & Algorithms",
+      "category": "soft",
+      "proficiency": null,
+      "tags": [
+        "cs-core"
+      ]
+    },
+    {
+      "name": "OOP",
+      "category": "soft",
+      "proficiency": null,
+      "tags": [
+        "cs-core"
+      ]
+    },
+    {
+      "name": "DBMS",
+      "category": "data",
+      "proficiency": null,
+      "tags": [
+        "cs-core"
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "category": "ml",
+      "proficiency": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Deep Learning",
+      "category": "ml",
+      "proficiency": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "RAG",
+      "category": "ml",
+      "proficiency": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "model fine-tuning",
+      "category": "ml",
+      "proficiency": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Agentic AI",
+      "category": "ml",
+      "proficiency": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "ML/AI data pipelines",
+      "category": "ml",
+      "proficiency": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "React",
+      "category": "frontend",
+      "proficiency": null,
+      "tags": [
+        "web"
+      ]
+    },
+    {
+      "name": "Vite",
+      "category": "frontend",
+      "proficiency": null,
+      "tags": [
+        "web"
+      ]
+    },
+    {
+      "name": "HTML",
+      "category": "frontend",
+      "proficiency": null,
+      "tags": [
+        "web"
+      ]
+    },
+    {
+      "name": "CSS",
+      "category": "frontend",
+      "proficiency": null,
+      "tags": [
+        "web"
+      ]
+    },
+    {
+      "name": "Docker",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "devops"
+      ]
+    },
+    {
+      "name": "CI/CD",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "devops"
+      ]
+    },
+    {
+      "name": "Prometheus",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "monitoring"
+      ]
+    },
+    {
+      "name": "MLflow",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "mlops"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "devops"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Personal Interview Examiner",
+      "project_type": "project",
+      "tech_stack": [
+        "RAG",
+        "Llama",
+        "NotebookLM",
+        "FastAPI",
+        "Docker"
+      ],
+      "impact_stat": null,
+      "one_liner": "Built an AI-powered interview preparation platform that retrieves context from resumes and job descriptions.",
+      "full_description": "Built an AI-powered interview preparation platform that retrieves context from resumes and job descriptions to generate personalized questions, skill-gap analysis and recommendations through integrated RAG and LLM workflows.",
+      "tags": [
+        "ai",
+        "rag",
+        "interview-prep"
+      ],
+      "date_range": null
+    },
+    {
+      "title": "Loan Risk Score Prediction",
+      "project_type": "project",
+      "tech_stack": [
+        "Python",
+        "Scikit-learn",
+        "CatBoost",
+        "SHAP",
+        "FastAPI"
+      ],
+      "impact_stat": null,
+      "one_liner": "Engineered a credit-risk pipeline with feature engineering, leakage control, and time-based validation.",
+      "full_description": "Engineered a credit-risk pipeline with feature engineering, leakage control, and time-based validation. A quality-first, leakage-aware approach to data and model integrity, served via a FastAPI REST API.",
+      "tags": [
+        "ml",
+        "credit-risk",
+        "data-pipeline"
+      ],
+      "date_range": null
+    },
+    {
+      "title": "MindMode - AI Communication Coach",
+      "project_type": "project",
+      "tech_stack": [
+        "Mistral-7B",
+        "LoRA",
+        "FastAPI",
+        "Docker"
+      ],
+      "impact_stat": null,
+      "one_liner": "Fine-tuned Mistral-7B with LoRA on a custom dataset to coach leadership, negotiation, and decision-making.",
+      "full_description": "Fine-tuned Mistral-7B with LoRA on a custom dataset to coach leadership, negotiation, and decision-making; deployed as a containerised FastAPI service.",
+      "tags": [
+        "ai",
+        "fine-tuning",
+        "coaching"
+      ],
+      "date_range": null
+    }
+  ]
+}

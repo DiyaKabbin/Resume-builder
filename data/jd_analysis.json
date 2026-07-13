@@ -1,0 +1,38 @@
+{
+  "required_skills": [
+    "Java",
+    "JavaScript",
+    "Python",
+    "C++",
+    "Spring Boot",
+    "React JS",
+    "Angular 16",
+    "AWS",
+    "SQL"
+  ],
+  "seniority": "intern",
+  "tone": "technical",
+  "company_signals": [
+    "AI innovation focused",
+    "fast-paced",
+    "research-oriented"
+  ],
+  "top_keywords": [
+    "AI",
+    "Software Development",
+    "Full-stack",
+    "Cloud",
+    "Distributed Systems"
+  ],
+  "normalized_skills": [
+    "java",
+    "javascript",
+    "python",
+    "c++",
+    "spring boot",
+    "react js",
+    "angular 16",
+    "aws",
+    "sql"
+  ]
+}

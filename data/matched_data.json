@@ -1,0 +1,426 @@
+{
+  "matched_projects": [
+    {
+      "id": 1,
+      "title": "Personal Interview Examiner",
+      "project_type": "project",
+      "tech_stack": [
+        "RAG",
+        "Llama",
+        "NotebookLM",
+        "FastAPI",
+        "Docker"
+      ],
+      "impact_stat": null,
+      "one_liner": "Built an AI-powered interview preparation platform that retrieves context from resumes and job descriptions.",
+      "full_description": "Built an AI-powered interview preparation platform that retrieves context from resumes and job descriptions to generate personalized questions, skill-gap analysis and recommendations through integrated RAG and LLM workflows.",
+      "tags": [
+        "ai",
+        "rag",
+        "interview-prep"
+      ],
+      "date_range": null,
+      "created_at": "2026-07-10 09:56:18.576429"
+    },
+    {
+      "id": 3,
+      "title": "MindMode - AI Communication Coach",
+      "project_type": "project",
+      "tech_stack": [
+        "Mistral-7B",
+        "LoRA",
+        "FastAPI",
+        "Docker"
+      ],
+      "impact_stat": null,
+      "one_liner": "Fine-tuned Mistral-7B with LoRA on a custom dataset to coach leadership, negotiation, and decision-making.",
+      "full_description": "Fine-tuned Mistral-7B with LoRA on a custom dataset to coach leadership, negotiation, and decision-making; deployed as a containerised FastAPI service.",
+      "tags": [
+        "ai",
+        "fine-tuning",
+        "coaching"
+      ],
+      "date_range": null,
+      "created_at": "2026-07-10 09:56:18.576429"
+    },
+    {
+      "id": 2,
+      "title": "Loan Risk Score Prediction",
+      "project_type": "project",
+      "tech_stack": [
+        "Python",
+        "Scikit-learn",
+        "CatBoost",
+        "SHAP",
+        "FastAPI"
+      ],
+      "impact_stat": null,
+      "one_liner": "Engineered a credit-risk pipeline with feature engineering, leakage control, and time-based validation.",
+      "full_description": "Engineered a credit-risk pipeline with feature engineering, leakage control, and time-based validation. A quality-first, leakage-aware approach to data and model integrity, served via a FastAPI REST API.",
+      "tags": [
+        "ml",
+        "credit-risk",
+        "data-pipeline"
+      ],
+      "date_range": null,
+      "created_at": "2026-07-10 09:56:18.576429"
+    }
+  ],
+  "reordered_skills": [
+    {
+      "id": 10,
+      "name": "Python",
+      "category": "backend",
+      "proficiency": null,
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "JavaScript",
+      "category": "backend",
+      "proficiency": null,
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "C++",
+      "category": "backend",
+      "proficiency": null,
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Azure AI Services",
+      "category": "data",
+      "proficiency": "familiar",
+      "tags": [
+        "cloud",
+        "ai"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Microsoft Foundry",
+      "category": "data",
+      "proficiency": "familiar",
+      "tags": [
+        "cloud"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Copilot Studio",
+      "category": "data",
+      "proficiency": "familiar",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Machine Learning",
+      "category": "ml",
+      "proficiency": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Deep Learning",
+      "category": "ml",
+      "proficiency": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "RAG",
+      "category": "ml",
+      "proficiency": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "model fine-tuning",
+      "category": "ml",
+      "proficiency": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Agentic AI",
+      "category": "ml",
+      "proficiency": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": 25,
+      "name": "ML/AI data pipelines",
+      "category": "ml",
+      "proficiency": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Pandas",
+      "category": "data",
+      "proficiency": null,
+      "tags": [
+        "data-analysis"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "NumPy",
+      "category": "data",
+      "proficiency": null,
+      "tags": [
+        "data-analysis"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Matplotlib",
+      "category": "data",
+      "proficiency": null,
+      "tags": [
+        "data-analysis"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Excel",
+      "category": "data",
+      "proficiency": null,
+      "tags": [
+        "spreadsheet"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "CSV/Data Imports & Exports",
+      "category": "data",
+      "proficiency": null,
+      "tags": [
+        "data-processing"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "ERP workflows",
+      "category": "data",
+      "proficiency": "familiar",
+      "tags": [
+        "enterprise"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "C",
+      "category": "backend",
+      "proficiency": null,
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Git",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "version-control"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Google Colab",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "QGIS",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "geospatial"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Data Structures & Algorithms",
+      "category": "soft",
+      "proficiency": null,
+      "tags": [
+        "cs-core"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "OOP",
+      "category": "soft",
+      "proficiency": null,
+      "tags": [
+        "cs-core"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "DBMS",
+      "category": "data",
+      "proficiency": null,
+      "tags": [
+        "cs-core"
+      ]
+    },
+    {
+      "id": 26,
+      "name": "React",
+      "category": "frontend",
+      "proficiency": null,
+      "tags": [
+        "web"
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Vite",
+      "category": "frontend",
+      "proficiency": null,
+      "tags": [
+        "web"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "HTML",
+      "category": "frontend",
+      "proficiency": null,
+      "tags": [
+        "web"
+      ]
+    },
+    {
+      "id": 29,
+      "name": "CSS",
+      "category": "frontend",
+      "proficiency": null,
+      "tags": [
+        "web"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Docker",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "devops"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "CI/CD",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "devops"
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Prometheus",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "monitoring"
+      ]
+    },
+    {
+      "id": 33,
+      "name": "MLflow",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "mlops"
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Kubernetes",
+      "category": "tools",
+      "proficiency": null,
+      "tags": [
+        "devops"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "company": "Resilience AI",
+      "role": "AI/ML Intern",
+      "date_range": "Aug 2025 - Nov 2025",
+      "raw_bullets": [
+        "Delivered 70+ data projects end-to-end, extracting, preprocessing, and quality-checking geospatial data in QGIS to meet AI model-training requirements on deadline, directly analogous to annotation-project delivery against SLAs.",
+        "Built and documented automated data-extraction workflows in Python, authoring reusable scripts and step-by-step SOPs that cut turnaround time and enabled team-wide reuse.",
+        "Maintained data quality and consistency across high-volume tasks through detail-oriented checks and error tracking, demonstrating strong attention to detail and data accuracy required for ERP data migration and data-fallout resolution.",
+        "Developed React + Vite frontend components with JSON and API-driven features to support data tooling and reporting."
+      ],
+      "tags": [
+        "ai",
+        "ml",
+        "python",
+        "data-engineering",
+        "react",
+        "qgis",
+        "automation"
+      ],
+      "display_order": 1
+    }
+  ],
+  "hook": {
+    "id": 1,
+    "section": "hook",
+    "content": "Electronics & Communication Engineering graduate with hands-on experience in data analysis, Python automation, and AI/ML-driven workflows. Delivered 70+ data-centric projects involving data extraction, validation, and process automation. Strong interest in analyzing system behavior through structured investigation, root cause analysis, and pattern detection in complex data and interaction systems.",
+    "tags": [
+      "ece",
+      "data-analysis",
+      "ai-ml"
+    ],
+    "used_count": 0,
+    "created_at": "2026-07-10 09:56:18.576429"
+  },
+  "adaptability": {
+    "id": 2,
+    "section": "adaptability",
+    "content": "As Chess Club Captain, I led and trained my team to secure 3rd place in the VTU Rest-of-Bangalore Division, successfully managing team performance, coordination, and morale to qualify for State Level competition.",
+    "tags": [
+      "leadership",
+      "team-coordination",
+      "strategy"
+    ],
+    "used_count": 0,
+    "created_at": "2026-07-10 09:56:18.576429"
+  }
+}
